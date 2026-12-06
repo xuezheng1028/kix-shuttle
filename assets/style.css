@@ -196,9 +196,57 @@ footer p{max-width:46em}
 .perks li{position:relative;padding-left:22px;font-weight:500}
 .perks li::before{content:"";position:absolute;left:0;top:.6em;width:12px;height:12px;background:var(--sign)}
 
+/* calculator */
+.calc{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start;margin-top:8px}
+.calc-form{background:var(--paper);border:1px solid var(--line-dark);border-top:6px solid var(--ink);padding:28px}
+.calc input,.calc select{border:2px solid var(--line-dark)}
+.calc input[type="radio"],.calc input[type="checkbox"]{width:auto;margin:0;flex:none}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.calc fieldset{border:0;padding:0;margin:0 0 22px}
+.calc fieldset:last-child{margin-bottom:0}
+.calc legend{font-weight:700;color:var(--ink);padding:0;margin-bottom:10px}
+.ins-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.ins{display:flex;align-items:flex-start;gap:10px;margin:0;padding:12px;background:var(--white);border:2px solid var(--line-dark);cursor:pointer}
+.ins b,.ins small{display:block}
+.ins small{font-size:.85rem;opacity:.8}
+.ins:has(input:checked){border-color:var(--ink);background:var(--mist)}
+.ins:has(input:focus-visible),.opt label:has(input:focus-visible){outline:3px solid var(--sign);outline-offset:2px}
+.opt{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;margin-bottom:8px;background:var(--white);border:1px solid var(--line-dark)}
+.opt label{display:flex;align-items:center;gap:10px;margin:0;cursor:pointer;font-weight:500}
+.opt .op{font-size:.9rem;white-space:nowrap}
+.opt select{width:auto;padding:6px 8px}
+.quote{position:sticky;top:84px;background:var(--white);border:1px solid var(--line-dark);border-top:6px solid var(--sign);padding:26px}
+.q-co{margin:0 0 4px;font-size:.85rem;opacity:.75}
+.quote h3{font-size:1.7rem;margin-bottom:12px}
+.q-empty{margin:0;padding:20px 0;border-top:1px solid var(--line-dark)}
+.q-error{color:#9b1c1c;font-weight:700}
+.q-period{margin:0 0 6px;padding:0}
+.q-period div{display:flex;justify-content:space-between;gap:16px;padding:6px 0;border-top:1px solid var(--line-dark)}
+.q-period dt{opacity:.75}
+.q-period dd{margin:0;font-weight:500;text-align:right}
+.q-row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:10px 0;border-top:1px solid var(--line-dark)}
+.q-row small,.q-total small{display:block;font-size:.82rem;opacity:.75;font-weight:400}
+.q-row b{font-family:var(--head);font-size:1.25rem;font-weight:600;color:var(--ink);white-space:nowrap}
+.q-pay{border-top:3px solid var(--ink)}
+.q-pay b{font-size:1.6rem}
+.q-total{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:14px;padding:16px 18px;background:var(--ink);color:var(--white)}
+.q-total b{font-family:var(--head);font-size:2.1rem;color:var(--sign);white-space:nowrap}
+.q-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.q-actions[hidden]{display:none}
+.btn-outline{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn-outline:hover{background:var(--mist)}
+.q-note{font-size:.82rem;opacity:.8;margin:16px 0 0}
+@media print{
+  body *{visibility:hidden !important}
+  .quote,.quote *{visibility:visible !important}
+  .quote{position:absolute !important;left:0;top:0;width:100%;border:0}
+  .no-print{display:none !important}
+}
+
 /* ---------- responsive ---------- */
 @media (max-width:900px){
-  .hero-grid,.doors,.split,.fleet,.contact-grid,.uses{grid-template-columns:1fr}
+  .hero-grid,.doors,.split,.fleet,.contact-grid,.uses,.calc{grid-template-columns:1fr}
+  .quote{position:static}
   .split{gap:24px}
   .car+.car{border-left:0;border-top:1px solid var(--line-dark)}
   .steps{grid-template-columns:1fr}
@@ -210,11 +258,14 @@ footer p{max-width:46em}
   .hero{padding:48px 0 64px}
   .doors{margin-top:36px}
 }
+@media (max-width:600px){
+  .cgrid,.ins-grid{grid-template-columns:1fr}
+}
 @media (max-width:520px){
   .brand small{display:none}
   .board-head,.row{grid-template-columns:1.5fr .9fr 1.1fr;gap:8px}
   .row .fare{font-size:1.2rem}
-  .car,form,.door,.checkboard{padding:24px 20px}
+  .car,form,.door,.checkboard,.calc-form,.quote{padding:24px 20px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}

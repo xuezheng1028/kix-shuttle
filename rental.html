@@ -135,12 +135,70 @@
       <li data-i18n="pk.3">追加の費用は、事前にすべてご案内します</li>
     </ul>
 
+    <p><a class="link-btn" href="#calculator" data-i18n="rd.calc">料金を計算する</a></p>
+
     <p class="note" data-i18n="rd.lic"><strong>運転免許について：</strong>日本の免許証、または1949年ジュネーブ条約に基づく国際運転免許証が必要です。中国本土の免許証では、日本で運転できません。</p>
   </div>
 </section>
 
+<!-- ================= CALCULATOR ================= -->
+<section id="calculator">
+  <div class="wrap">
+    <h2 data-c="h2">料金シミュレーション</h2>
+    <p class="lead" data-c="lead">受取と返却の日時、車種、保険、オプションを選ぶと、料金の目安が表示されます。</p>
+
+    <div class="calc">
+      <div class="calc-form">
+        <div class="cgrid">
+          <div class="field">
+            <label for="c-pick" data-c="pick">受取日時</label>
+            <input id="c-pick" type="datetime-local">
+          </div>
+          <div class="field">
+            <label for="c-ret" data-c="ret">返却日時</label>
+            <input id="c-ret" type="datetime-local">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="c-car" data-c="car">車種</label>
+          <select id="c-car"></select>
+        </div>
+
+        <fieldset>
+          <legend data-c="ins">保険</legend>
+          <div class="ins-grid">
+            <label class="ins"><input type="radio" name="c-ins" value="0" checked><span><b data-c="ins0">なし</b><small data-p="ins0"></small></span></label>
+            <label class="ins"><input type="radio" name="c-ins" value="1"><span><b data-c="ins1">標準保険</b><small data-p="ins1"></small></span></label>
+            <label class="ins"><input type="radio" name="c-ins" value="2"><span><b data-c="ins2">フル保険</b><small data-p="ins2"></small></span></label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend data-c="opt">オプション</legend>
+          <div class="opt"><label for="o-etc"><input type="checkbox" id="o-etc"><span data-c="o.etc">ETCカード貸出</span></label><span class="op" data-p="etc"></span></div>
+          <div class="opt"><label for="o-seat"><input type="checkbox" id="o-seat"><span data-c="o.seat">チャイルドシート</span></label><span class="op"><span data-p="seat"></span> <select id="o-seat-n" aria-label="n" disabled><option>1</option><option>2</option><option>3</option><option>4</option></select></span></div>
+          <div class="opt"><label for="o-osaka"><input type="checkbox" id="o-osaka"><span data-c="o.osaka">大阪市内 配車・引取</span></label><span class="op" data-p="osaka"></span></div>
+          <div class="opt"><label for="o-kix"><input type="checkbox" id="o-kix"><span data-c="o.kix">関西空港 配車・引取</span></label><span class="op" data-p="kix"></span></div>
+        </fieldset>
+      </div>
+
+      <aside class="quote" aria-live="polite">
+        <p class="q-co">淳睦株式会社 · 080-3018-9697</p>
+        <h3 data-c="q.title">お見積もり（概算）</h3>
+        <div id="q-body"></div>
+        <div class="q-actions no-print" id="q-actions" hidden>
+          <button type="button" class="btn btn-primary" id="q-send" data-c="q.send">この内容で問い合わせる</button>
+          <button type="button" class="btn btn-outline" id="q-print" data-c="q.print">印刷 / PDFで保存</button>
+        </div>
+        <p class="q-note" data-c="q.note">表示は概算です。最終金額は、ご予約の際にご案内します。高速料金や駐車料金は、利用した分が別途かかります。</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
 <!-- ================= HOW IT WORKS ================= -->
-<section id="how">
+<section class="alt" id="how">
   <div class="wrap">
     <h2 data-i18n="rd.how">ご利用の流れ</h2>
     <ol class="steps">
@@ -161,7 +219,7 @@
 </section>
 
 <!-- ================= TIPS ================= -->
-<section class="alt" id="tips">
+<section id="tips">
   <div class="wrap">
     <h2 data-i18n="dr.h2">日本でレンタカーを使うときのポイント</h2>
     <ul class="uses">
@@ -174,7 +232,7 @@
 </section>
 
 <!-- ================= FAQ ================= -->
-<section id="faq">
+<section class="alt" id="faq">
   <div class="wrap">
     <h2 data-i18n="fq.h2">よくある質問</h2>
     <details>
@@ -251,5 +309,6 @@
 </footer>
 
 <script src="assets/site.js"></script>
+<script src="assets/calc.js"></script>
 </body>
 </html>

@@ -55,7 +55,7 @@
       "rental.sub":"Car rental in Izumisano, near Kansai Airport. From compact cars to minivans and a Tesla, from ¥4,980 per 24 hours.","rental.f3":"Unlimited mileage",
       "rp.title":"What to bring","rp.l1":"A Japanese driver's license, or an International Driving Permit","rp.l2":"Your passport, if you are a foreign national","rp.l3":"Your dates, number of people and preferred car",
       "rp.warn":"A mainland China license cannot be used to drive in Japan.",
-      "rd.veh":"Cars and prices","rd.p":"Prices are per 24 hours. We tell you the pickup location when you book.",
+      "rd.veh":"Cars and prices","rd.calc":"Estimate your fare","rd.p":"Prices are per 24 hours. We tell you the pickup location when you book.",
       "rd.c1":"Car","rd.c3":"Price per 24 hours","rd.v1":"Toyota Aqua / Nissan Note (5 seats)","rd.v2":"Nissan Serena (8 seats)","rd.v3":"Toyota Alphard, 3rd generation (8 seats)","rd.v4":"Toyota Alphard / Vellfire, 3rd generation (airline-style seats)","rd.v5":"Tesla Model Y (2026 model)","rd.v6":"Toyota HiAce (10 seats)","pk.1":"Unlimited mileage","pk.2":"One-way rental, returning the car at a different location, is available","pk.3":"We tell you every extra charge in advance",
       "rd.how":"How renting works",
       "rd.s1t":"Tell us the date and car","rd.s1p":"By phone, LINE or WhatsApp, send your dates, number of people and preferred car.",
@@ -108,7 +108,7 @@
       "rental.sub":"位于泉佐野、靠近关西机场的租车服务。从小型车、商务车到特斯拉，24小时4,980日元起。","rental.f3":"不限里程",
       "rp.title":"租车所需物品","rp.l1":"日本驾照，或国际驾照","rp.l2":"护照（外国游客）","rp.l3":"用车日期、人数和想要的车型",
       "rp.warn":"中国大陆驾照不能在日本驾驶。",
-      "rd.veh":"车辆与价格","rd.p":"价格为每24小时的费用。取车地点会在预约时告知。",
+      "rd.veh":"车辆与价格","rd.calc":"计算费用","rd.p":"价格为每24小时的费用。取车地点会在预约时告知。",
       "rd.c1":"车型","rd.c3":"每24小时价格","rd.v1":"丰田 AQUA / 日产 NOTE（5座）","rd.v2":"日产 Serena（8座）","rd.v3":"丰田三代埃尔法（8座）","rd.v4":"丰田三代埃尔法 / 威尔法（航空座椅）","rd.v5":"特斯拉 Model Y（2026款）","rd.v6":"丰田海狮（10座）","pk.1":"不限里程","pk.2":"支持异地取还车（在其他地点还车）","pk.3":"所有额外费用，都会提前告知",
       "rd.how":"租车流程",
       "rd.s1t":"告知日期与车型","rd.s1p":"通过电话、LINE 或 WhatsApp，告诉我们用车日期、人数和想要的车型。",
@@ -212,6 +212,7 @@
       b.setAttribute("aria-pressed", b.getAttribute("data-lang") === l ? "true" : "false");
     });
     renderBoard(!!first);
+    document.dispatchEvent(new CustomEvent("langchange", { detail: l }));
     if (!first) { try { localStorage.setItem("lang", l); } catch(e){} }
   }
 
