@@ -77,6 +77,13 @@
       "f.date":"Preferred date","f.name":"Your name","f.msg":"Details (destination, passengers, flight number)","f.send":"Send by email",
       "f.note":"Pressing the button opens your email app. If it's urgent, please call or use LINE.",
       "f.route":"Destination",
+      "map.title":"Where Kansai Airport is, and where we go (schematic, not to scale)","map.sea":"Osaka Bay","map.osaka":"Osaka","map.kobe":"Kobe","map.kyoto":"Kyoto","map.nara":"Nara","map.waka":"Wakayama","map.kix":"Kansai Airport",
+      "ab.h2":"About Junboku","ab.p1":"Junboku Co., Ltd. is based in Izumisano, the city where Kansai International Airport stands. We run airport transfers and car rental from right next to the airport.","ab.p2":"You can have a driver take you to your destination, or take a car of your own for the trip. Either way, you can start right after you land.","ab.p3":"We can help in Japanese, English and Chinese.",
+      "alt.al":"Photo of the Toyota Alphard","alt.ts":"Photo of the Tesla Model Y","alt.rt":"Photo of a rental car",
+      "us.h2":"When people use our transfer","us.t1":"Your first trip to Japan","us.p1":"Go from the arrivals hall to your hotel without changing trains, even with large suitcases.","us.t2":"Families and groups","us.p2":"The Alphard seats up to 6, with room for the luggage too.","us.t3":"Early or late flights","us.p3":"We take bookings 24 hours a day, so early departures and late arrivals are fine.","us.t4":"Business and corporate guests","us.p4":"We offer corporate billing, monthly settlement and receipts.",
+      "tp.h2":"How it works","tp.s1t":"Book","tp.s1p":"By phone, LINE or WhatsApp, tell us the date, number of people and destination (or flight number).","tp.s2t":"Meet at the airport","tp.s2p":"We tell you where to meet and how to reach us when you book.","tp.s3t":"Go to your destination","tp.s3p":"We take you and your luggage to your hotel or home.",
+      "rin.h2":"Set out from right next to the airport","rin.p1":"With a car, you can reach places that are hard to get to by train or bus, on your own schedule. Use us as your base in Izumisano for drives around Kansai.","rin.p2":"We confirm the car and price for your dates and group size. Tell us what you need to get started.",
+      "dr.h2":"Tips for renting a car in Japan","dr.t1":"Drive on the left","dr.p1":"Japan drives on the left. If you are unsure, please talk to us before you set out.","dr.t2":"Tolls and parking","dr.p2":"Expressway tolls and parking fees are charged for what you use. Ask us when you book about ETC.","dr.t3":"Where to go","dr.p3":"We are happy to talk through destinations, such as day trips to Kyoto and Nara, or a drive to Wakayama and Shirahama.","dr.t4":"Returning the car","dr.p4":"We explain the return time and fuel conditions when you book.",
       "pv.h":"Privacy","pv.p":"We use the personal information you give us only to handle your booking and contact you. We do not share it with third parties except where the law requires."
     },
     zh: {
@@ -123,6 +130,13 @@
       "f.date":"希望日期","f.name":"姓名","f.msg":"需求（目的地、人数、航班号等）","f.send":"通过邮件发送",
       "f.note":"点击按钮后，将打开您的邮件应用。如有急事，请直接打电话或使用 LINE。",
       "f.route":"目的地",
+      "map.title":"关西机场与主要目的地的位置示意图（非精确地图）","map.sea":"大阪湾","map.osaka":"大阪","map.kobe":"神户","map.kyoto":"京都","map.nara":"奈良","map.waka":"和歌山","map.kix":"关西机场",
+      "ab.h2":"关于淳睦株式会社","ab.p1":"淳睦株式会社位于关西国际机场所在的泉佐野市，在机场附近提供机场接送和租车服务。","ab.p2":"您可以请司机直接送到目的地，也可以租一辆车自己出行。下飞机当天就能出发前往关西各地。","ab.p3":"可以用日语、英语、中文与我们沟通。",
+      "alt.al":"丰田埃尔法车辆照片","alt.ts":"特斯拉 Model Y 车辆照片","alt.rt":"租车照片",
+      "us.h2":"这些情况适合使用接送服务","us.t1":"第一次来日本","us.p1":"从到达大厅直接前往酒店，不用换乘，大行李箱也不用担心。","us.t2":"家庭与团体","us.p2":"埃尔法最多可乘6人，行李也能一起装下。","us.t3":"清晨或深夜的航班","us.p3":"我们24小时受理预约，清晨出发和深夜到达都可以咨询。","us.t4":"出差与企业客户","us.p4":"支持对公结算、月结，并可开具收据。",
+      "tp.h2":"使用流程","tp.s1t":"预约","tp.s1p":"通过电话、LINE 或 WhatsApp，告诉我们日期、人数和目的地（或航班号）。","tp.s2t":"在机场会合","tp.s2p":"预约时，我们会告知会合地点和联系方式。","tp.s3t":"前往目的地","tp.s3p":"连同行李一起，送您到酒店或住所。",
+      "rin.h2":"从机场旁边，自由出发","rin.p1":"有了车，坐电车和巴士不方便到达的地方，也能按自己的计划前往。可以以泉佐野为据点，驾车游览关西各地。","rin.p2":"车型和价格会根据日期和人数为您确认。请先告诉我们您的需求。",
+      "dr.h2":"在日本租车的注意事项","dr.t1":"靠左行驶","dr.p1":"日本是靠左行驶。如果对驾驶不放心，出发前请先和我们商量。","dr.t2":"高速费与停车费","dr.p2":"高速公路和停车场的费用按实际使用另计。ETC 的情况，请在预约时咨询。","dr.t3":"目的地建议","dr.p3":"京都、奈良一日游，或前往和歌山、白滨方向的自驾，都可以和我们商量。","dr.t4":"还车","dr.p4":"还车时间和燃油条件，预约时会为您说明。",
       "pv.h":"隐私说明","pv.p":"您提供的个人信息仅用于处理预约和与您联系。除法律要求外，不会提供给第三方。"
     }
   };
@@ -133,6 +147,10 @@
   document.querySelectorAll("[data-i18n]").forEach(function(el){
     var k = el.getAttribute("data-i18n");
     if (!(k in JA)) JA[k] = el.innerHTML;
+  });
+  document.querySelectorAll("[data-i18n-alt]").forEach(function(el){
+    var k = el.getAttribute("data-i18n-alt");
+    if (!(k in JA)) JA[k] = el.getAttribute("alt");
   });
   JA["f.route"] = "行き先";
   T.ja = JA;
@@ -180,6 +198,10 @@
     document.querySelectorAll("[data-i18n]").forEach(function(el){
       var k = el.getAttribute("data-i18n");
       el.innerHTML = (dict[k] !== undefined) ? dict[k] : base[k];
+    });
+    document.querySelectorAll("[data-i18n-alt]").forEach(function(el){
+      var k = el.getAttribute("data-i18n-alt");
+      el.setAttribute("alt", (dict[k] !== undefined) ? dict[k] : base[k]);
     });
     if (META[page]) {
       document.title = META[page][l].t;
