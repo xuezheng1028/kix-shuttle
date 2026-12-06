@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>関西空港 送迎・観光チャーター｜淳睦株式会社</title>
+<meta name="description" content="関西国際空港から大阪・神戸・京都・奈良・和歌山へ。フライト追跡、遅延でも追加料金なし。24時間受付。">
+<meta name="theme-color" content="#0A1F33">
+<link rel="canonical" href="https://junbokuco.com/transfer.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="関西空港 送迎・観光チャーター｜淳睦株式会社">
+<meta property="og:description" content="関西国際空港から大阪・神戸・京都・奈良・和歌山へ。24時間受付。">
+<meta property="og:url" content="https://junbokuco.com/transfer.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Noto+Sans+SC:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+
+<!--
+  編集メモ：送迎の許可（運輸局）の名称と番号を、会社概要（index.html）に記入してください。
+  料金・所要時間は assets/site.js の ROUTES で変更できます。
+-->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TaxiService",
+  "name": "淳睦株式会社 空港送迎 (Junboku Airport Transfer)",
+  "url": "https://junbokuco.com/transfer.html",
+  "telephone": "+81-80-3018-9697",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "中町4-1-25",
+    "addressLocality": "泉佐野市",
+    "addressRegion": "大阪府",
+    "addressCountry": "JP"
+  },
+  "areaServed": ["大阪", "神戸", "京都", "奈良", "和歌山"]
+}
+</script>
+</head>
+<body data-page="transfer">
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="淳睦株式会社"><b>淳睦</b><small>Junboku</small></a>
+    <nav class="nav" aria-label="main">
+      <a href="transfer.html" aria-current="page" data-i18n="nav.transfer">空港送迎</a>
+      <a href="rental.html" data-i18n="nav.rental">レンタカー</a>
+      <a href="index.html#company" data-i18n="nav.company">会社概要</a>
+      <a href="#contact" data-i18n="nav.contact">お問い合わせ</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="ja" aria-pressed="true">日本語</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" data-lang="zh" aria-pressed="false">中文</button>
+    </div>
+    <a class="call" href="tel:+818030189697" data-i18n="hd.call">電話予約</a>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= HERO ================= -->
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1 data-i18n="hero.h1">関西空港から、<br>そのまま目的地へ。</h1>
+      <p class="sub" data-i18n="tr.sub">到着ゲートでのお迎えから、ホテルやご自宅まで。24時間ご予約を受け付けています。</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="tel:+818030189697" data-i18n="hero.cta1">電話で予約する</a>
+        <a class="btn btn-ghost" href="https://line.me/R/ti/p/%40junbokuka" target="_blank" rel="noopener" data-i18n="hero.cta2">LINEで相談する</a>
+      </div>
+      <ul class="facts">
+        <li data-i18n="hero.f1">24時間・年中無休</li>
+        <li data-i18n="hero.f2">日本語・English・中文に対応</li>
+        <li data-i18n="hero.f3">法人請求・領収書発行に対応</li>
+      </ul>
+    </div>
+
+    <div class="board" aria-labelledby="board-title">
+      <h2 class="board-title" id="board-title" data-i18n="board.title" style="margin-bottom:14px">関西国際空港 発</h2>
+      <div class="board-head">
+        <span data-i18n="board.dest">行き先</span>
+        <span data-i18n="board.time">所要時間</span>
+        <span data-i18n="board.fare">片道料金</span>
+      </div>
+      <div id="board-rows"></div>
+      <p class="board-note" data-i18n="board.note">1〜4名の目安です。高速料金は実費をいただきます。行き先を押すと、お問い合わせ欄に入ります。</p>
+    </div>
+  </div>
+</div>
+
+<!-- ================= SERVICE ================= -->
+<section class="alt">
+  <div class="wrap split">
+    <div>
+      <h2 data-i18n="tr.h2">サービス内容</h2>
+      <p class="lead" data-i18n="tr.p">到着ゲートでお迎えし、ホテルやご自宅までお届けします。フライトを追跡し、遅延しても追加料金はいただきません。</p>
+    </div>
+    <ul class="deflist">
+      <li data-i18n="tr.l1">到着お迎え（ネームボードでご案内）</li>
+      <li data-i18n="tr.l2">出発お見送り（ドアツードア）</li>
+      <li data-i18n="tr.l3">ご家族・グループ（最大6名）</li>
+      <li data-i18n="tr.l4">法人請求・領収書の発行</li>
+      <li data-i18n="tr.l5">関西観光チャーター（半日〜1日）</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= FLEET ================= -->
+<section id="fleet">
+  <div class="wrap">
+    <h2 data-i18n="fl.h2">送迎車両</h2>
+    <p class="lead" data-i18n="fl.p">空港送迎では、次の2車種からお選びいただけます。</p>
+    <div class="fleet">
+      <div class="car">
+        <h3 data-i18n="al.name">トヨタ アルファード</h3>
+        <ul>
+          <li data-i18n="al.l1">最大6名</li>
+          <li data-i18n="al.l2">大きなスーツケースも積み込めます</li>
+          <li data-i18n="al.l3">車内Wi-Fi、USB充電</li>
+        </ul>
+      </div>
+      <div class="car">
+        <h3 data-i18n="ts.name">テスラ Model Y</h3>
+        <ul>
+          <li data-i18n="ts.l1">最大5名</li>
+          <li data-i18n="ts.l2">電気自動車。車内がとても静かです</li>
+          <li data-i18n="ts.l3">広いトランク</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section id="faq" class="alt">
+  <div class="wrap">
+    <h2 data-i18n="fq.h2">よくある質問</h2>
+    <details>
+      <summary data-i18n="fq.q1">フライトが遅れたらどうなりますか？</summary>
+      <p data-i18n="fq.a1">フライトを追跡しています。遅延による待機に、追加料金はいただきません。</p>
+    </details>
+    <details>
+      <summary data-i18n="fq.q2">高速道路料金は料金に含まれますか？</summary>
+      <p data-i18n="fq.a2">料金の目安には含まれていません。高速料金は実費でご請求します。</p>
+    </details>
+    <details>
+      <summary data-i18n="fq.q3">どうやって予約できますか？</summary>
+      <p data-i18n="fq.a3">電話、LINE、WhatsApp、メールで24時間受け付けています。日時・人数・行き先（または便名）をお知らせください。</p>
+    </details>
+    <details>
+      <summary data-i18n="fq.q4">領収書や法人請求はできますか？</summary>
+      <p data-i18n="fq.a4">はい。法人請求、月次精算、領収書の発行に対応しています。</p>
+    </details>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <h2 data-i18n="ct.h2">ご予約・お問い合わせ</h2>
+      <p data-i18n="ct.p">日時・人数・行き先（またはご希望の車種）をお知らせください。24時間受け付けています。</p>
+      <a class="big-tel" href="tel:+818030189697">080-3018-9697</a>
+      <ul class="cl">
+        <li><span>LINE</span><span><a href="https://line.me/R/ti/p/%40junbokuka" target="_blank" rel="noopener">@junbokuka</a></span></li>
+        <li><span>WhatsApp</span><span><a href="https://wa.me/818030189697" target="_blank" rel="noopener">080-3018-9697</a></span></li>
+        <li><span data-i18n="ct.mail">メール</span><span><a id="mail-link" href="#">—</a></span></li>
+        <li><span data-i18n="ct.addr">所在地</span><span><span data-i18n="co.v2">大阪府泉佐野市中町4-1-25</span><br><a href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%98%AA%E5%BA%9C%E6%B3%89%E4%BD%90%E9%87%8E%E5%B8%82%E4%B8%AD%E7%94%BA4-1-25" target="_blank" rel="noopener" data-i18n="ct.map">地図を開く</a></span></li>
+      </ul>
+    </div>
+
+    <form id="inq" data-default-service="transfer" novalidate>
+      <div class="field">
+        <label for="f-service" data-i18n="f.service">ご希望のサービス</label>
+        <select id="f-service" name="service">
+          <option value="transfer" data-i18n="f.o1">空港送迎</option>
+          <option value="rental" data-i18n="f.o2">レンタカー</option>
+          <option value="charter" data-i18n="f.o3">観光チャーター</option>
+          <option value="other" data-i18n="f.o4">その他</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-date" data-i18n="f.date">ご希望日</label>
+        <input id="f-date" name="date" type="date">
+      </div>
+      <div class="field">
+        <label for="f-name" data-i18n="f.name">お名前</label>
+        <input id="f-name" name="name" type="text" autocomplete="name">
+      </div>
+      <div class="field">
+        <label for="f-msg" data-i18n="f.msg">ご要望（行き先・人数・便名など）</label>
+        <textarea id="f-msg" name="msg"></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit" data-i18n="f.send">メールで送る</button>
+      <p class="form-note" data-i18n="f.note">ボタンを押すと、お使いのメールアプリが開きます。お急ぎの場合は、お電話かLINEをご利用ください。</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <ul class="foot-nav">
+      <li><a href="index.html" >淳睦株式会社</a></li>
+      <li><a href="rental.html" data-i18n="nav.rental">レンタカー</a></li>
+      <li><a href="index.html#company" data-i18n="nav.company">会社概要</a></li>
+    </ul>
+    <h3 data-i18n="pv.h">プライバシーについて</h3>
+    <p data-i18n="pv.p">お預かりした個人情報は、ご予約とご連絡のためだけに使用します。法令に基づく場合を除き、第三者には提供しません。</p>
+    <p class="copy">© <span id="year"></span> 淳睦株式会社 / Junboku Co., Ltd.</p>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
