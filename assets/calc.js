@@ -228,8 +228,22 @@
 
   function syncSeat(){ $("o-seat-n").disabled = !$("o-seat").checked; }
 
+  /* 分は10分単位にそろえます（手入力された場合は最も近い10分に丸めます） */
+  function snap(el){
+    if (!el.value) return;
+    var d = new Date(el.value);
+    if (isNaN(d)) return;
+    var step = 10 * 60000;
+    d = new Date(Math.round(d.getTime() / step) * step);
+    function z(n){ return (n < 10 ? "0" : "") + n; }
+    el.value = d.getFullYear() + "-" + z(d.getMonth() + 1) + "-" + z(d.getDate()) + "T" + z(d.getHours()) + ":" + z(d.getMinutes());
+  }
+
   root.addEventListener("input", function(){ syncSeat(); render(); });
-  root.addEventListener("change", function(){ syncSeat(); render(); });
+  root.addEventListener("change", function(e){
+    if (e.target === $("c-pick") || e.target === $("c-ret")) snap(e.target);
+    syncSeat(); render();
+  });
   $("q-send").addEventListener("click", toContact);
   $("q-print").addEventListener("click", function(){ window.print(); });
 
