@@ -25,9 +25,9 @@
       zh:{ t:"关西机场接送与观光包车｜淳睦株式会社", d:"关西国际机场至大阪、神户、京都、奈良、和歌山的接送服务。追踪航班，延误不额外收费，24小时受理。" }
     },
     rental: {
-      ja:{ t:"レンタカー（泉佐野・関西空港周辺）｜淳睦株式会社", d:"泉佐野のレンタカー。関西空港周辺から、関西を自分のペースで。ご予約は電話・LINE・WhatsAppで。" },
-      en:{ t:"Car Rental near Kansai Airport (Izumisano) | Junboku", d:"Car rental in Izumisano, near Kansai Airport. Book by phone, LINE or WhatsApp." },
-      zh:{ t:"租车（泉佐野・关西机场周边）｜淳睦株式会社", d:"泉佐野租车服务，位于关西机场周边。可通过电话、LINE、WhatsApp 预约。" }
+      ja:{ t:"レンタカー（泉佐野・関西空港周辺）｜淳睦株式会社", d:"泉佐野のレンタカー。24時間4,980円から、走行距離は無制限。ご予約は電話・LINE・WhatsAppで。" },
+      en:{ t:"Car Rental near Kansai Airport (Izumisano) | Junboku", d:"Car rental in Izumisano, near Kansai Airport. From ¥4,980 per 24 hours, unlimited mileage. Book by phone, LINE or WhatsApp." },
+      zh:{ t:"租车（泉佐野・关西机场周边）｜淳睦株式会社", d:"泉佐野租车服务，靠近关西机场。24小时4,980日元起，不限里程。可通过电话、LINE、WhatsApp 预约。" }
     }
   };
 
@@ -38,7 +38,7 @@
       "home.h1":"Kansai Airport transfers<br>and car rental.",
       "home.sub":"Based in Izumisano, taking bookings 24 hours a day. Choose what you need below.",
       "door1.h2":"Airport transfer","door1.p":"From Kansai Airport to Osaka, Kobe, Kyoto, Nara and Wakayama. We track your flight, and a delay costs you nothing extra.","door1.cta":"Go to airport transfer",
-      "door2.h2":"Car rental","door2.p":"For travelers who would rather drive themselves around Kansai. We confirm the car and price for your dates.","door2.cta":"Go to car rental",
+      "door2.h2":"Car rental","door2.p":"For travelers who would rather drive themselves around Kansai. From compact cars to minivans and a Tesla, from ¥4,980 per 24 hours.","door2.cta":"Go to car rental",
       "hero.f1":"Open 24/7","hero.f2":"Japanese, English and Chinese","hero.f3":"Corporate billing and receipts",
       "hero.h1":"From Kansai Airport,<br>straight to where you're going.",
       "tr.sub":"From the arrivals gate to your hotel or front door. Bookings are open 24 hours a day.",
@@ -52,11 +52,11 @@
       "al.name":"Toyota Alphard","al.l1":"Up to 6 passengers","al.l2":"Room for large suitcases","al.l3":"Onboard Wi-Fi and USB charging",
       "ts.name":"Tesla Model Y","ts.l1":"Up to 5 passengers","ts.l2":"Fully electric, with a very quiet cabin","ts.l3":"Spacious trunk",
       "rental.h1":"Explore Kansai<br>at your own pace.",
-      "rental.sub":"Car rental in Izumisano, near Kansai Airport. We confirm the car and price for your dates.",
+      "rental.sub":"Car rental in Izumisano, near Kansai Airport. From compact cars to minivans and a Tesla, from ¥4,980 per 24 hours.","rental.f3":"Unlimited mileage",
       "rp.title":"What to bring","rp.l1":"A Japanese driver's license, or an International Driving Permit","rp.l2":"Your passport, if you are a foreign national","rp.l3":"Your dates, number of people and preferred car",
       "rp.warn":"A mainland China license cannot be used to drive in Japan.",
-      "rd.veh":"Cars and prices","rd.p":"We confirm the car, price and pickup location when you book.",
-      "rd.c1":"Class","rd.c2":"Seats","rd.c3":"Price per day","rd.r1":"Compact","rd.r2":"Minivan","rd.r3":"Alphard","rd.ask":"Please ask",
+      "rd.veh":"Cars and prices","rd.p":"Prices are per 24 hours. We tell you the pickup location when you book.",
+      "rd.c1":"Car","rd.c3":"Price per 24 hours","rd.v1":"Toyota Aqua / Nissan Note (5 seats)","rd.v2":"Nissan Serena (8 seats)","rd.v3":"Toyota Alphard, 3rd generation (8 seats)","rd.v4":"Toyota Alphard / Vellfire, 3rd generation (airline-style seats)","rd.v5":"Tesla Model Y (2026 model)","rd.v6":"Toyota HiAce (10 seats)","pk.1":"Unlimited mileage","pk.2":"One-way rental, returning the car at a different location, is available","pk.3":"We tell you every extra charge in advance",
       "rd.how":"How renting works",
       "rd.s1t":"Tell us the date and car","rd.s1p":"By phone, LINE or WhatsApp, send your dates, number of people and preferred car.",
       "rd.s2t":"Check your license and go","rd.s2p":"We check your driving license and passport, then inspect the car together.",
@@ -82,7 +82,7 @@
       "alt.al":"Photo of the Toyota Alphard","alt.ts":"Photo of the Tesla Model Y","alt.rt":"Photo of a rental car",
       "us.h2":"When people use our transfer","us.t1":"Your first trip to Japan","us.p1":"Go from the arrivals hall to your hotel without changing trains, even with large suitcases.","us.t2":"Families and groups","us.p2":"The Alphard seats up to 6, with room for the luggage too.","us.t3":"Early or late flights","us.p3":"We take bookings 24 hours a day, so early departures and late arrivals are fine.","us.t4":"Business and corporate guests","us.p4":"We offer corporate billing, monthly settlement and receipts.",
       "tp.h2":"How it works","tp.s1t":"Book","tp.s1p":"By phone, LINE or WhatsApp, tell us the date, number of people and destination (or flight number).","tp.s2t":"Meet at the airport","tp.s2p":"We tell you where to meet and how to reach us when you book.","tp.s3t":"Go to your destination","tp.s3p":"We take you and your luggage to your hotel or home.",
-      "rin.h2":"Set out from right next to the airport","rin.p1":"With a car, you can reach places that are hard to get to by train or bus, on your own schedule. Use us as your base in Izumisano for drives around Kansai.","rin.p2":"We confirm the car and price for your dates and group size. Tell us what you need to get started.",
+      "rin.h2":"Set out from right next to the airport","rin.p1":"With a car, you can reach places that are hard to get to by train or bus, on your own schedule. Use us as your base in Izumisano for drives around Kansai.","rin.p2":"Prices for each car are in the table below. Tell us your dates and group size.",
       "dr.h2":"Tips for renting a car in Japan","dr.t1":"Drive on the left","dr.p1":"Japan drives on the left. If you are unsure, please talk to us before you set out.","dr.t2":"Tolls and parking","dr.p2":"Expressway tolls and parking fees are charged for what you use. Ask us when you book about ETC.","dr.t3":"Where to go","dr.p3":"We are happy to talk through destinations, such as day trips to Kyoto and Nara, or a drive to Wakayama and Shirahama.","dr.t4":"Returning the car","dr.p4":"We explain the return time and fuel conditions when you book.",
       "pv.h":"Privacy","pv.p":"We use the personal information you give us only to handle your booking and contact you. We do not share it with third parties except where the law requires."
     },
@@ -91,7 +91,7 @@
       "home.h1":"关西机场接送<br>与租车。",
       "home.sub":"以泉佐野为据点，24小时受理预约。请选择您需要的服务。",
       "door1.h2":"机场接送","door1.p":"从关西机场前往大阪、神户、京都、奈良、和歌山。我们会追踪航班，延误不会额外收费。","door1.cta":"进入机场接送",
-      "door2.h2":"租车","door2.p":"适合想按自己节奏游览关西的旅客。车型与价格会根据您的日期为您确认。","door2.cta":"进入租车",
+      "door2.h2":"租车","door2.p":"适合想按自己节奏游览关西的旅客。从小型车、商务车到特斯拉，24小时4,980日元起。","door2.cta":"进入租车",
       "hero.f1":"24小时全年无休","hero.f2":"支持日语、英语、中文","hero.f3":"可开具发票与收据，支持对公结算",
       "hero.h1":"从关西机场，<br>直达您的目的地。",
       "tr.sub":"从到达口接机，直接送到酒店或住所。24小时受理预约。",
@@ -105,11 +105,11 @@
       "al.name":"丰田 埃尔法（Alphard）","al.l1":"最多6人","al.l2":"可放置大号行李箱","al.l3":"车内 Wi-Fi、USB 充电",
       "ts.name":"特斯拉 Model Y","ts.l1":"最多5人","ts.l2":"纯电动车，车内非常安静","ts.l3":"宽敞的后备箱",
       "rental.h1":"自己驾车，<br>随心游览关西。",
-      "rental.sub":"位于泉佐野、靠近关西机场的租车服务。车型与价格会根据您的日期为您确认。",
+      "rental.sub":"位于泉佐野、靠近关西机场的租车服务。从小型车、商务车到特斯拉，24小时4,980日元起。","rental.f3":"不限里程",
       "rp.title":"租车所需物品","rp.l1":"日本驾照，或国际驾照","rp.l2":"护照（外国游客）","rp.l3":"用车日期、人数和想要的车型",
       "rp.warn":"中国大陆驾照不能在日本驾驶。",
-      "rd.veh":"车辆与价格","rd.p":"车型、价格和取车地点，预约时为您说明。",
-      "rd.c1":"车型级别","rd.c2":"座位数","rd.c3":"每日价格","rd.r1":"小型车","rd.r2":"商务车","rd.r3":"埃尔法","rd.ask":"请咨询",
+      "rd.veh":"车辆与价格","rd.p":"价格为每24小时的费用。取车地点会在预约时告知。",
+      "rd.c1":"车型","rd.c3":"每24小时价格","rd.v1":"丰田 AQUA / 日产 NOTE（5座）","rd.v2":"日产 Serena（8座）","rd.v3":"丰田三代埃尔法（8座）","rd.v4":"丰田三代埃尔法 / 威尔法（航空座椅）","rd.v5":"特斯拉 Model Y（2026款）","rd.v6":"丰田海狮（10座）","pk.1":"不限里程","pk.2":"支持异地取还车（在其他地点还车）","pk.3":"所有额外费用，都会提前告知",
       "rd.how":"租车流程",
       "rd.s1t":"告知日期与车型","rd.s1p":"通过电话、LINE 或 WhatsApp，告诉我们用车日期、人数和想要的车型。",
       "rd.s2t":"确认驾照后出发","rd.s2p":"我们会核对驾照与护照，并和您一起检查车辆状况。",
@@ -135,7 +135,7 @@
       "alt.al":"丰田埃尔法车辆照片","alt.ts":"特斯拉 Model Y 车辆照片","alt.rt":"租车照片",
       "us.h2":"这些情况适合使用接送服务","us.t1":"第一次来日本","us.p1":"从到达大厅直接前往酒店，不用换乘，大行李箱也不用担心。","us.t2":"家庭与团体","us.p2":"埃尔法最多可乘6人，行李也能一起装下。","us.t3":"清晨或深夜的航班","us.p3":"我们24小时受理预约，清晨出发和深夜到达都可以咨询。","us.t4":"出差与企业客户","us.p4":"支持对公结算、月结，并可开具收据。",
       "tp.h2":"使用流程","tp.s1t":"预约","tp.s1p":"通过电话、LINE 或 WhatsApp，告诉我们日期、人数和目的地（或航班号）。","tp.s2t":"在机场会合","tp.s2p":"预约时，我们会告知会合地点和联系方式。","tp.s3t":"前往目的地","tp.s3p":"连同行李一起，送您到酒店或住所。",
-      "rin.h2":"从机场旁边，自由出发","rin.p1":"有了车，坐电车和巴士不方便到达的地方，也能按自己的计划前往。可以以泉佐野为据点，驾车游览关西各地。","rin.p2":"车型和价格会根据日期和人数为您确认。请先告诉我们您的需求。",
+      "rin.h2":"从机场旁边，自由出发","rin.p1":"有了车，坐电车和巴士不方便到达的地方，也能按自己的计划前往。可以以泉佐野为据点，驾车游览关西各地。","rin.p2":"各车型价格见下表。请告诉我们您的日期和人数。",
       "dr.h2":"在日本租车的注意事项","dr.t1":"靠左行驶","dr.p1":"日本是靠左行驶。如果对驾驶不放心，出发前请先和我们商量。","dr.t2":"高速费与停车费","dr.p2":"高速公路和停车场的费用按实际使用另计。ETC 的情况，请在预约时咨询。","dr.t3":"目的地建议","dr.p3":"京都、奈良一日游，或前往和歌山、白滨方向的自驾，都可以和我们商量。","dr.t4":"还车","dr.p4":"还车时间和燃油条件，预约时会为您说明。",
       "pv.h":"隐私说明","pv.p":"您提供的个人信息仅用于处理预约和与您联系。除法律要求外，不会提供给第三方。"
     }

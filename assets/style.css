@@ -119,7 +119,7 @@ table{width:100%;border-collapse:collapse;background:var(--white)}
 th,td{text-align:left;padding:13px 16px;border-bottom:1px solid var(--line-dark);vertical-align:top}
 th{font-weight:700;color:var(--ink);background:var(--mist);font-size:.92rem}
 .scroll{overflow-x:auto;margin-bottom:36px}
-.scroll table{min-width:520px}
+.scroll table{min-width:360px}
 
 .steps{list-style:none;margin:0 0 36px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:s}
 .steps li{counter-increment:s;border-top:3px solid var(--ink);padding-top:14px}
@@ -190,6 +190,11 @@ footer p{max-width:46em}
 .uses li{padding:20px 0;border-top:1px solid var(--line-dark)}
 .uses h3{font-size:1.3rem;margin-bottom:.3em}
 .uses p{margin:0;max-width:30em}
+
+.price{font-family:var(--head);font-size:1.35rem;font-weight:600;color:var(--ink);white-space:nowrap;width:9em}
+.perks{list-style:none;margin:0 0 28px;padding:0;display:flex;flex-wrap:wrap;gap:10px 32px}
+.perks li{position:relative;padding-left:22px;font-weight:500}
+.perks li::before{content:"";position:absolute;left:0;top:.6em;width:12px;height:12px;background:var(--sign)}
 
 /* ---------- responsive ---------- */
 @media (max-width:900px){
