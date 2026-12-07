@@ -320,3 +320,6 @@ footer p{max-width:46em}
   .bb-link{flex:0 0 auto;padding:10px 14px;font-weight:700;color:var(--ink);border:1px solid var(--line-dark);border-radius:2px}
   .bb-go{flex:1;text-align:center}
 }
+
+.pdp-sold{font-size:.9rem;color:#C8341F}
+#records{margin-bottom:24px}#records table{max-width:560px}#records th,#records td{text-align:left}

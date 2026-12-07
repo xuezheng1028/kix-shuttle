@@ -1,0 +1,4 @@
+{
+  "_说明": "只填写真实发生并已完成的订单。每笔一行，不要填客人姓名等个人信息。product 固定为 osaka-transfer，status 为 completed。页面上的销量数字就是这里 completed 的条数。",
+  "orders": []
+}

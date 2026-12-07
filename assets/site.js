@@ -53,7 +53,7 @@
       "tr.h2":"What the service includes",
       "tr.p":"We meet you at the arrivals gate and take you to your hotel or door. We track your flight, and a delay costs you nothing extra.",
       "pd.tag":"Airport transfer · private car","pd.h2":"Kansai Airport → Osaka City","pd.p":"We meet you in the arrivals hall and take you to your hotel or home in Osaka City. The car is yours alone: no other passengers.","pd.unit":"per car, one way, tax included","pd.l1":"Private car (1–4 passengers as a guide)","pd.l2":"Meet in the arrivals hall, luggage loaded for you","pd.l3":"Flight tracking: no waiting charge if your flight is late","pd.l4":"Expressway tolls are charged separately at cost","pd.l5":"Receipts and corporate billing available","pd.sell":"Seller","pd.cta":"Book this transfer","pd.note":"Tell us your date, number of passengers and flight number. We will reply to confirm.","pd.msg":"Product: Kansai Airport → Osaka City private transfer ¥14,000",
-      "pp.more":"View details","pp.crumb":"Airport transfer","pp.new":"New","pp.title":"Kansai Airport → Osaka City: private car transfer (hotel or home)","pp.t1":"Private car","pp.t2":"Arrivals hall pickup","pp.t3":"Flight tracking","pp.t4":"Receipts available","pp.tab1":"Details","pp.tab2":"Reviews","pp.tab3":"Seller","pp.h1":"What you get","pp.in":"Included","pp.out":"Not included","pp.in1":"One private car for your group","pp.in2":"Meeting in the arrivals hall","pp.in3":"Luggage loading","pp.in4":"Flight tracking and free waiting if late","pp.out1":"Expressway tolls (charged at cost)","pp.out2":"Anything not listed on this page: please ask first","pp.h2":"At a glance","pp.k1":"Route","pp.v1":"Kansai International Airport → Osaka City (Namba / Umeda area)","pp.k2":"Travel time","pp.v2":"About 50–60 minutes","pp.k3":"Vehicle","pp.v3":"Toyota Alphard (up to 6) or Tesla Model Y (up to 5)","pp.k4":"Price","pp.v4":"¥14,000 per car, one way, tax included","pp.h3":"How it works","pp.s1":"Send your date, passengers and flight number","pp.s1p":"By phone, LINE, WhatsApp or the form below.","pp.s2":"We confirm","pp.s2p":"We reply to confirm your booking and the meeting point.","pp.s3":"We meet you at the airport","pp.s3p":"Your driver meets you in the arrivals hall and loads your luggage.","pp.s4":"Arrive at your hotel or home","pp.s4p":"Tolls are settled at actual cost.","pp.h4":"Customer reviews","pp.empty":"No reviews yet. Reviews from customers who have completed a trip will appear here.","pp.h5":"Seller information","pp.call":"Call","pp.book":"Book now",
+      "pp.more":"View details","pp.sold":"{n} completed trips","pp.rec":"Completed bookings (anonymous)","pp.rc1":"Date","pp.rc2":"Route","pp.rc3":"Amount","pp.crumb":"Airport transfer","pp.new":"New","pp.title":"Kansai Airport → Osaka City: private car transfer (hotel or home)","pp.t1":"Private car","pp.t2":"Arrivals hall pickup","pp.t3":"Flight tracking","pp.t4":"Receipts available","pp.tab1":"Details","pp.tab2":"Reviews","pp.tab3":"Seller","pp.h1":"What you get","pp.in":"Included","pp.out":"Not included","pp.in1":"One private car for your group","pp.in2":"Meeting in the arrivals hall","pp.in3":"Luggage loading","pp.in4":"Flight tracking and free waiting if late","pp.out1":"Expressway tolls (charged at cost)","pp.out2":"Anything not listed on this page: please ask first","pp.h2":"At a glance","pp.k1":"Route","pp.v1":"Kansai International Airport → Osaka City (Namba / Umeda area)","pp.k2":"Travel time","pp.v2":"About 50–60 minutes","pp.k3":"Vehicle","pp.v3":"Toyota Alphard (up to 6) or Tesla Model Y (up to 5)","pp.k4":"Price","pp.v4":"¥14,000 per car, one way, tax included","pp.h3":"How it works","pp.s1":"Send your date, passengers and flight number","pp.s1p":"By phone, LINE, WhatsApp or the form below.","pp.s2":"We confirm","pp.s2p":"We reply to confirm your booking and the meeting point.","pp.s3":"We meet you at the airport","pp.s3p":"Your driver meets you in the arrivals hall and loads your luggage.","pp.s4":"Arrive at your hotel or home","pp.s4p":"Tolls are settled at actual cost.","pp.h4":"Customer reviews","pp.empty":"No reviews yet. Reviews from customers who have completed a trip will appear here.","pp.h5":"Seller information","pp.call":"Call","pp.book":"Book now",
       "tr.l1":"Arrival pickup, with a name board","tr.l2":"Departure drop-off, door to door","tr.l3":"Families and groups, up to 6","tr.l4":"Corporate billing and receipts","tr.l5":"Kansai sightseeing charter, half or full day",
       "fl.h2":"Transfer vehicles","fl.p":"For airport transfers, you can choose between these two cars.",
       "al.name":"Toyota Alphard","al.l1":"Up to 6 passengers","al.l2":"Room for large suitcases","al.l3":"Onboard Wi-Fi and USB charging",
@@ -108,7 +108,7 @@
       "tr.h2":"服务内容",
       "tr.p":"我们在到达口迎接您，直接送到酒店或住所。我们会追踪航班，航班延误不会额外收费。",
       "pd.tag":"机场接送 · 包车","pd.h2":"关西机场 → 大阪市内","pd.p":"在到达大厅接您，送到大阪市内的酒店或住处。整车只为您一家服务，不与其他乘客拼车。","pd.unit":"每车 · 单程 · 含税","pd.l1":"整车包车（参考 1–4 位乘客）","pd.l2":"到达大厅接机，帮您装行李","pd.l3":"跟踪航班，延误不收等待费","pd.l4":"高速公路费另计，按实际费用收取","pd.l5":"可开具收据，支持对公结算","pd.sell":"销售方","pd.cta":"预约这个行程","pd.note":"请告知日期、人数和航班号，我们会回复确认。","pd.msg":"商品：关西机场 → 大阪市内 包车接送 ¥14,000",
-      "pp.more":"查看商品详情","pp.crumb":"机场接送","pp.new":"新上架","pp.title":"关西机场 → 大阪市内 包车接送（送到酒店或住处）","pp.t1":"整车包车","pp.t2":"到达大厅接机","pp.t3":"跟踪航班","pp.t4":"可开收据","pp.tab1":"商品详情","pp.tab2":"用户评价","pp.tab3":"商家信息","pp.h1":"服务内容","pp.in":"包含","pp.out":"不含","pp.in1":"整车只为您的团队服务","pp.in2":"到达大厅接机","pp.in3":"协助装行李","pp.in4":"跟踪航班，延误免费等待","pp.out1":"高速公路费（按实际费用收取）","pp.out2":"本页未列出的项目：请先咨询","pp.h2":"一目了然","pp.k1":"线路","pp.v1":"关西国际机场 → 大阪市内（难波・梅田一带）","pp.k2":"行驶时间","pp.v2":"约 50–60 分钟","pp.k3":"车型","pp.v3":"丰田 Alphard（最多 6 人）或 特斯拉 Model Y（最多 5 人）","pp.k4":"价格","pp.v4":"每车 ¥14,000，单程，含税","pp.h3":"预订流程","pp.s1":"告知日期、人数和航班号","pp.s1p":"电话、LINE、WhatsApp 或下方表单均可。","pp.s2":"我们确认","pp.s2p":"回复确认预订和集合地点。","pp.s3":"机场接机","pp.s3p":"司机在到达大厅接您，并协助装行李。","pp.s4":"送达酒店或住处","pp.s4p":"高速费按实际费用结算。","pp.h4":"用户评价","pp.empty":"暂无评价。完成行程的客人的评价会显示在这里。","pp.h5":"商家信息","pp.call":"电话","pp.book":"立即预约",
+      "pp.more":"查看商品详情","pp.sold":"已成交 {n} 单","pp.rec":"成交记录（匿名）","pp.rc1":"日期","pp.rc2":"线路","pp.rc3":"金额","pp.crumb":"机场接送","pp.new":"新上架","pp.title":"关西机场 → 大阪市内 包车接送（送到酒店或住处）","pp.t1":"整车包车","pp.t2":"到达大厅接机","pp.t3":"跟踪航班","pp.t4":"可开收据","pp.tab1":"商品详情","pp.tab2":"用户评价","pp.tab3":"商家信息","pp.h1":"服务内容","pp.in":"包含","pp.out":"不含","pp.in1":"整车只为您的团队服务","pp.in2":"到达大厅接机","pp.in3":"协助装行李","pp.in4":"跟踪航班，延误免费等待","pp.out1":"高速公路费（按实际费用收取）","pp.out2":"本页未列出的项目：请先咨询","pp.h2":"一目了然","pp.k1":"线路","pp.v1":"关西国际机场 → 大阪市内（难波・梅田一带）","pp.k2":"行驶时间","pp.v2":"约 50–60 分钟","pp.k3":"车型","pp.v3":"丰田 Alphard（最多 6 人）或 特斯拉 Model Y（最多 5 人）","pp.k4":"价格","pp.v4":"每车 ¥14,000，单程，含税","pp.h3":"预订流程","pp.s1":"告知日期、人数和航班号","pp.s1p":"电话、LINE、WhatsApp 或下方表单均可。","pp.s2":"我们确认","pp.s2p":"回复确认预订和集合地点。","pp.s3":"机场接机","pp.s3p":"司机在到达大厅接您，并协助装行李。","pp.s4":"送达酒店或住处","pp.s4p":"高速费按实际费用结算。","pp.h4":"用户评价","pp.empty":"暂无评价。完成行程的客人的评价会显示在这里。","pp.h5":"商家信息","pp.call":"电话","pp.book":"立即预约",
       "tr.l1":"到达口举牌接机","tr.l2":"出发送机，门到门服务","tr.l3":"家庭与团体，最多6人","tr.l4":"对公结算，可开具收据","tr.l5":"关西观光包车（半天至一天）",
       "fl.h2":"接送车辆","fl.p":"机场接送可在以下两款车型中选择。",
       "al.name":"丰田 埃尔法（Alphard）","al.l1":"最多6人","al.l2":"可放置大号行李箱","al.l3":"车内 Wi-Fi、USB 充电",
@@ -198,6 +198,27 @@
     if (msg && msg.value.indexOf(line) === -1) msg.value = line + (msg.value ? "\n" + msg.value : "");
     var sv = document.getElementById("f-service"); if (sv) sv.value = "transfer";
   });
+
+  /* ---- 販売実績：assets/sales.json の実際の記録だけを表示する ---- */
+  var SALES = null;
+  function renderSales(){
+    if (page !== "osaka" || !SALES) return;
+    var list = SALES.filter(function(o){ return o.product === "osaka-transfer" && o.status === "completed"; });
+    var el = document.getElementById("sold"), box = document.getElementById("records");
+    if (!list.length) { if (el) el.hidden = true; if (box) box.hidden = true; return; }
+    var L = (T[cur] || {}), fmt = function(k){ return L[k] || ({ "pp.sold":"販売実績 {n}件", "pp.rec":"成約記録（匿名）", "pp.rc1":"日付", "pp.rc2":"区間", "pp.rc3":"金額" })[k]; };
+    if (el) { el.textContent = fmt("pp.sold").replace("{n}", list.length); el.hidden = false; }
+    if (box) {
+      var rows = list.slice().sort(function(a,b){ return a.date < b.date ? 1 : -1; }).slice(0, 10);
+      box.innerHTML = "<h3>" + fmt("pp.rec") + "</h3><table class='profile'><thead><tr><th>" + fmt("pp.rc1") + "</th><th>" + fmt("pp.rc2") + "</th><th>" + fmt("pp.rc3") + "</th></tr></thead><tbody>" +
+        rows.map(function(o){ return "<tr><td>" + String(o.date).replace(/[<>&]/g,"") + "</td><td>関西空港 → 大阪市内</td><td>¥" + Number(o.amount).toLocaleString("en-US") + "</td></tr>"; }).join("") + "</tbody></table>";
+      box.hidden = false;
+    }
+  }
+  if (page === "osaka" && window.fetch) {
+    fetch("assets/sales.json", { cache: "no-cache" }).then(function(r){ return r.ok ? r.json() : null; }).then(function(j){ if (j && Array.isArray(j.orders)) { SALES = j.orders; renderSales(); } }).catch(function(){});
+    document.addEventListener("langchange", renderSales);
+  }
 
   function pickRoute(r){
     var msg = document.getElementById("f-msg");
