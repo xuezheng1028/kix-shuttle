@@ -1,4 +1,11 @@
 {
-  "_说明": "只填写真实发生并已完成的订单。每笔一行，不要填客人姓名等个人信息。product 固定为 osaka-transfer，status 为 completed。页面上的销量数字就是这里 completed 的条数。",
-  "orders": []
+  "_说明": "只填写真实发生并已完成的订单。orders：商品页的逐笔记录（product 固定 osaka-transfer，status completed），页面销量=条数。summary：全公司按月的完成件数，显示在首页和送迎页。不要填客人姓名等个人信息。",
+  "orders": [],
+  "summary": [
+    {
+      "period": "2026-11",
+      "count": 69,
+      "note": "11月 机场接送 全部已完成（来源：订单管理系统，金额合计 ¥2,287,857）"
+    }
+  ]
 }

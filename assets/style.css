@@ -323,3 +323,5 @@ footer p{max-width:46em}
 
 .pdp-sold{font-size:.9rem;color:#C8341F}
 #records{margin-bottom:24px}#records table{max-width:560px}#records th,#records td{text-align:left}
+
+.stat-line{margin:1.4em 0 0;padding:6px 14px;display:inline-block;border-left:4px solid var(--sign);background:rgba(255,255,255,.08);font-size:.95rem}
