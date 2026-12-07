@@ -8,3 +8,4 @@ tesla.jpg        transfer.html  (Tesla Model Y, landscape 16:10)
 rental-hero.jpg  rental.html    (rental car, landscape 16:10)
 
 Tips: JPG, about 1600 px wide, under 500 KB each. / 建议 JPG，宽约1600像素，每张小于500KB。
+osaka-transfer.jpg  osaka-transfer.html (transfer car photo, landscape 16:10 / 接送车照片)
