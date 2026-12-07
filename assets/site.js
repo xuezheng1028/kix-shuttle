@@ -4,7 +4,7 @@
 
   /* ---- 空港送迎ページの行き先ボード ---- */
   var ROUTES = [
-    { ja:"大阪市内（難波・梅田）",       en:"Osaka City (Namba / Umeda)",   zh:"大阪市内（难波・梅田）", t:"50–60", f:"20,000–24,000" },
+    { ja:"大阪市内（難波・梅田）",       en:"Osaka City (Namba / Umeda)",   zh:"大阪市内（难波・梅田）", t:"50–60", f:"14,000" },
     { ja:"神戸（三宮・元町）",           en:"Kobe (Sannomiya / Motomachi)", zh:"神户（三宫・元町）",     t:"60–70", f:"24,000–30,000" },
     { ja:"京都（京都駅・祇園）",         en:"Kyoto (Station / Gion)",       zh:"京都（京都站・祇园）",   t:"80–100", f:"24,000–30,000" },
     { ja:"奈良（東大寺・近鉄奈良）",     en:"Nara (Todai-ji / Kintetsu)",   zh:"奈良（东大寺・近铁奈良）", t:"70–90", f:"20,000–25,000" },
@@ -47,6 +47,7 @@
       "board.note":"Guide for 1–4 passengers. Expressway tolls are charged at cost. Select a destination to add it to your inquiry.",
       "tr.h2":"What the service includes",
       "tr.p":"We meet you at the arrivals gate and take you to your hotel or door. We track your flight, and a delay costs you nothing extra.",
+      "pd.tag":"Airport transfer · private car","pd.h2":"Kansai Airport → Osaka City","pd.p":"We meet you in the arrivals hall and take you to your hotel or home in Osaka City. The car is yours alone: no other passengers.","pd.unit":"per car, one way, tax included","pd.l1":"Private car (1–4 passengers as a guide)","pd.l2":"Meet in the arrivals hall, luggage loaded for you","pd.l3":"Flight tracking: no waiting charge if your flight is late","pd.l4":"Expressway tolls are charged separately at cost","pd.l5":"Receipts and corporate billing available","pd.sell":"Seller","pd.cta":"Book this transfer","pd.note":"Tell us your date, number of passengers and flight number. We will reply to confirm.","pd.msg":"Product: Kansai Airport → Osaka City private transfer ¥14,000",
       "tr.l1":"Arrival pickup, with a name board","tr.l2":"Departure drop-off, door to door","tr.l3":"Families and groups, up to 6","tr.l4":"Corporate billing and receipts","tr.l5":"Kansai sightseeing charter, half or full day",
       "fl.h2":"Transfer vehicles","fl.p":"For airport transfers, you can choose between these two cars.",
       "al.name":"Toyota Alphard","al.l1":"Up to 6 passengers","al.l2":"Room for large suitcases","al.l3":"Onboard Wi-Fi and USB charging",
@@ -100,6 +101,7 @@
       "board.note":"以上为1–4人的参考价格，高速费按实际费用另计。点击目的地，会自动填入咨询表单。",
       "tr.h2":"服务内容",
       "tr.p":"我们在到达口迎接您，直接送到酒店或住所。我们会追踪航班，航班延误不会额外收费。",
+      "pd.tag":"机场接送 · 包车","pd.h2":"关西机场 → 大阪市内","pd.p":"在到达大厅接您，送到大阪市内的酒店或住处。整车只为您一家服务，不与其他乘客拼车。","pd.unit":"每车 · 单程 · 含税","pd.l1":"整车包车（参考 1–4 位乘客）","pd.l2":"到达大厅接机，帮您装行李","pd.l3":"跟踪航班，延误不收等待费","pd.l4":"高速公路费另计，按实际费用收取","pd.l5":"可开具收据，支持对公结算","pd.sell":"销售方","pd.cta":"预约这个行程","pd.note":"请告知日期、人数和航班号，我们会回复确认。","pd.msg":"商品：关西机场 → 大阪市内 包车接送 ¥14,000",
       "tr.l1":"到达口举牌接机","tr.l2":"出发送机，门到门服务","tr.l3":"家庭与团体，最多6人","tr.l4":"对公结算，可开具收据","tr.l5":"关西观光包车（半天至一天）",
       "fl.h2":"接送车辆","fl.p":"机场接送可在以下两款车型中选择。",
       "al.name":"丰田 埃尔法（Alphard）","al.l1":"最多6人","al.l2":"可放置大号行李箱","al.l3":"车内 Wi-Fi、USB 充电",
@@ -181,6 +183,14 @@
       box.appendChild(b);
     });
   }
+
+  document.addEventListener("click", function(e){
+    var t = e.target.closest ? e.target.closest("[data-pd]") : null;
+    if (!t) return;
+    var msg = document.getElementById("f-msg"), line = (T[cur] && T[cur]["pd.msg"]) || "商品: 関西空港 → 大阪市内 専用車送迎 ¥14,000";
+    if (msg && msg.value.indexOf(line) === -1) msg.value = line + (msg.value ? "\n" + msg.value : "");
+    var sv = document.getElementById("f-service"); if (sv) sv.value = "transfer";
+  });
 
   function pickRoute(r){
     var msg = document.getElementById("f-msg");
