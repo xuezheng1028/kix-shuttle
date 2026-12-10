@@ -220,8 +220,8 @@
     if (el) { el.textContent = fmt("pp.sold").replace("{n}", list.length); el.hidden = false; }
     if (box) {
       var rows = list.slice().sort(function(a,b){ return a.date < b.date ? 1 : -1; }).slice(0, 10);
-      box.innerHTML = "<h3>" + fmt("pp.rec") + "</h3><table class='profile'><thead><tr><th>" + fmt("pp.rc1") + "</th><th>" + fmt("pp.rc2") + "</th><th>" + fmt("pp.rc3") + "</th></tr></thead><tbody>" +
-        rows.map(function(o){ return "<tr><td>" + String(o.date).replace(/[<>&]/g,"") + "</td><td>関西空港 → 大阪市内</td><td>¥" + Number(o.amount).toLocaleString("en-US") + "</td></tr>"; }).join("") + "</tbody></table>";
+      box.innerHTML = "<h3>" + fmt("pp.rec") + "</h3><table class='profile'><thead><tr><th>" + fmt("pp.rc1") + "</th><th>" + fmt("pp.rc2")  + "</th></tr></thead><tbody>" +
+        rows.map(function(o){ return "<tr><td>" + String(o.date).replace(/[<>&]/g,"") + "</td><td>関西空港 → 大阪市内</td></tr>"; }).join("") + "</tbody></table>";
       box.hidden = false;
     }
   }
